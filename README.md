@@ -16,8 +16,8 @@ Solutions and algorithm notes in C++
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy       | 42     |
-| Medium     | 46     |
+| Easy       | 46     |
+| Medium     | 54     |
 | Hard       | 05     |
 
 ## 🧠 Topics
